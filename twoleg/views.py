@@ -24,7 +24,7 @@ def index(request):
 def getusers(request):
     """View function for getusers page of site."""
     bb = BbRest(KEY, SECRET, f"https://{LEARNFQDN}" )
-    resp = bb.getusers()
+    resp = bb.GetUsers()
     user_json = resp.json()
     context = {
         'user_json': user_json,
